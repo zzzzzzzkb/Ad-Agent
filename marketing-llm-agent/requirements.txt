@@ -1,0 +1,10 @@
+transformers
+torch
+pandas
+jieba
+scikit-learn
+joblib
+numpy
+requests
+networkx
+langchain

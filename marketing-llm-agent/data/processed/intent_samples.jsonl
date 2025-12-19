@@ -1,0 +1,27 @@
+{"text": "最近转化率怎么样，帮我看下这周的效果", "label": "query_data"}
+{"text": "这几天广告花费多少了，ROI 怎么样", "label": "query_data"}
+{"text": "帮我看下昨天各个计划的点击率", "label": "query_data"}
+{"text": "最近一周哪个广告系列转化最好", "label": "query_data"}
+{"text": "帮我写一条抖音短视频广告文案，主打性价比", "label": "generate_copy"}
+{"text": "给新用户拉新活动写一段投放文案", "label": "generate_copy"}
+{"text": "给我几条适合朋友圈投放的广告文案", "label": "generate_copy"}
+{"text": "针对大学生人群写一份推广文案", "label": "generate_copy"}
+{"text": "用户最近都在吐槽什么，差评集中在哪些点", "label": "analyze_users"}
+{"text": "帮我分析下评论区里用户的主要抱怨", "label": "analyze_users"}
+{"text": "看看最近差评里大家都在说什么问题", "label": "analyze_users"}
+{"text": "我们的目标用户都是什么画像，有哪些偏好", "label": "analyze_users"}
+{"text": "这条文案能不能优化下标题，做两个 AB 版本", "label": "rewrite_copy"}
+{"text": "帮我改改这段广告文案，让点击率更高", "label": "rewrite_copy"}
+{"text": "给现在的投放文案出几个 AB 测试方案", "label": "rewrite_copy"}
+{"text": "把这份推广话术优化成两个不同风格的版本", "label": "rewrite_copy"}
+{"text": "这个视频素材点击率咋样，有没有下降", "label": "analyze_creative"}
+{"text": "帮我看看最近哪几个创意素材表现最好", "label": "analyze_creative"}
+{"text": "分析一下曝光高但是转化低的那些素材", "label": "analyze_creative"}
+{"text": "看看横版和竖版的视频素材效果有什么差异", "label": "analyze_creative"}
+{"text": "下周预算怎么分配比较合适", "label": "campaign_strategy"}
+{"text": "帮我出一份投放策略，重点控成本", "label": "campaign_strategy"}
+{"text": "出价大概要调到多少比较合适", "label": "campaign_strategy"}
+{"text": "新活动上线，给一个整体的广告投放方案", "label": "campaign_strategy"}
+{"text": "帮我讲个笑话", "label": "other"}
+{"text": "今天上海天气怎么样", "label": "other"}
+{"text": "帮我订一杯咖啡", "label": "other"}
